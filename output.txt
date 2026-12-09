@@ -1,1 +1,5 @@
 Hello world!
+È un file di prova
+Cina
+Giappone
+Italia
