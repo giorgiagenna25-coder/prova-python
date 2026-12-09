@@ -28,3 +28,5 @@ for campi in reader:        #iteriamo direttamente sull'oggetto reader
     voti.append(campi)
     
 print(voti)
+
+f.close()
