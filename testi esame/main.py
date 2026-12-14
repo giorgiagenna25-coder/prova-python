@@ -12,14 +12,32 @@
 # e per i caratteri speciali potete copiare da questi caratteri  [  ]  {  }  <  >
 
 file = open("presenze.txt", "r", encoding="utf-8")
+tagliato = file.rstrip().split(",")
 for i in file:
     print(i, end='')
 file.close()
+"""
+
+"""
+
+num_telefono = {}
+g_arrivo = {}
+g_partenza = {}
 
 
-#if g1_p1 > g1_p2 and g1_p1 < g2_p2:
-#   allora si sono incontrati
-#elif g1_p1 < g1_p2 and g2_p1 > g1_p2:
-#   allora si sono incontrati
-#else:
-#   non si sono incontrati
+"""
+if nome_presenze in sospetti.txt and nome_sospetti in presenze.txt:
+    if g1_S1 > g1_p2 and g1_S1 < g2_p2:
+        allora si sono incontrati
+    elif g1_S1 < g1_p2 and g2_S1 > g1_p2:
+        allora si sono incontrati
+    else:
+        non si sono incontrati
+if nome_sospetti in presenze.txt == false:
+    print("non c'era")
+"""
+
+"""
+print("contatti del cliente:" sospetto)
+for se si sono incontrati 
+"""
