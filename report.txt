@@ -1,0 +1,8 @@
+Numero di collegamenti totale: 4     Misure lette: 4
+Collegamenti sovraccarichi:
+   Nodo N02 = 0
+   Nodo N03 = 0
+   Nodo N04 = 0
+   Nodo N01 = 0
+Collegamenti critici:
+Carico totale massimo: nodo N02 = 190
