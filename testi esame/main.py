@@ -39,5 +39,5 @@ if nome_sospetti in presenze.txt == false:
 
 """
 print("contatti del cliente:" sospetto)
-for se si sono incontrati 
-"""
+for se si sono incontrati
+""" 
